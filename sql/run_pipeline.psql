@@ -1,0 +1,11 @@
+-- Run with psql from the project root against a new or empty database.
+\set ON_ERROR_STOP on
+
+\ir 01_create_customers_raw.sql
+
+\copy bank.customers_raw (row_number, customer_id, surname, credit_score, geography, gender, age, tenure, balance, num_of_products, has_cr_card, is_active_member, estimated_salary, exited) FROM 'data/raw/Churn_Modelling.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8')
+
+\ir 02_build_customers_cleaned.sql
+\ir 03_analysis_cleaned.sql
+
+\copy (SELECT * FROM bank.customers_cleaned ORDER BY row_number) TO 'data/processed/Churn_Modelling_cleaned.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8')

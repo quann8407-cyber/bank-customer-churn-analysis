@@ -1,0 +1,15 @@
+Check,Result,Status
+Number of rows,"10,000",OK
+Number of columns,14,OK
+Missing values,0,OK
+Duplicate CustomerId,0,OK
+Invalid Age,0,OK
+Invalid CreditScore,0,OK
+Invalid Tenure,0,OK
+Invalid Balance,0,OK
+Invalid NumOfProducts,0,OK
+Invalid IsActiveMember,0,OK
+Invalid HasCrCard,0,OK
+Invalid Exited,0,OK
+Inconsistent Geography,0,OK
+Inconsistent Gender,0,OK
